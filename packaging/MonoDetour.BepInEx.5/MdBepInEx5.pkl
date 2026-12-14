@@ -30,5 +30,6 @@ publish {
     "super-battle-golf"
     "mycopunk"
     "casualties-unknown"
+    "rhythm-doctor"
   }
 }
